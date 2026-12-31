@@ -1,0 +1,8 @@
+{
+  "name": "pyeek",
+  "owner": {"name": "pyeek"},
+  "description": "Plugins by pyeek.",
+  "plugins": [
+    {"name": "plan-viewer", "source": "./", "description": "Review Claude Code plans in a local web page."}
+  ]
+}
