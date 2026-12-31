@@ -1,5 +1,5 @@
 {
-  "name": "plan-viewer",
+  "name": "pyeek_ai_plan_viewer",
   "version": "0.1.0",
   "description": "A local web page for reviewing Claude Code plans, with every saved version kept.",
   "author": {"name": "pyeek"},
