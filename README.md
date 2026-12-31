@@ -5,7 +5,7 @@ Long plans are hard to review in a terminal. This Claude Code plugin turns your 
 
 ## Install
 
-    /plugin marketplace add <owner>/pyeek-ai-plan-viewer
+    /plugin marketplace add pyeek/pyeek-ai-plan-viewer
     /plugin install pyeek-ai-plan-viewer@pyeek
 
 From a local clone, use its path in the first command. Restart Claude Code, then open
