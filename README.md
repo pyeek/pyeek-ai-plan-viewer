@@ -1,12 +1,12 @@
-# pyeek_ai_plan_viewer
+# pyeek-ai-plan-viewer
 
 Long plans are hard to review in a terminal. This Claude Code plugin turns your plan files into a local web page,
 `~/plan-reviews/index.html`, and keeps every version of each plan, so text that is later overwritten is not lost.
 
 ## Install
 
-    /plugin marketplace add <owner>/pyeek_ai_plan_viewer
-    /plugin install pyeek_ai_plan_viewer@pyeek
+    /plugin marketplace add <owner>/pyeek-ai-plan-viewer
+    /plugin install pyeek-ai-plan-viewer@pyeek
 
 From a local clone, use its path in the first command. Restart Claude Code, then open
 `~/plan-reviews/index.html`. The page rebuilds when Claude writes or edits a file, and again at the end of each turn; reload it to see

@@ -3,6 +3,6 @@
   "owner": {"name": "pyeek"},
   "description": "Plugins by pyeek.",
   "plugins": [
-    {"name": "pyeek_ai_plan_viewer", "source": "./", "description": "Review Claude Code plans in a local web page."}
+    {"name": "pyeek-ai-plan-viewer", "source": "./", "description": "Review Claude Code plans in a local web page."}
   ]
 }
