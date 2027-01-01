@@ -25,4 +25,4 @@ Versions are saved when the page is built, so history starts when you install. D
 
 ## Test
 
-    python3 -I scripts/plans_page.py --test
+    python3 -I tests/test_plans_page.py
